@@ -3,7 +3,7 @@
 import re, json, html, pathlib, shutil, base64, io
 import build as B
 ROOT = B.ROOT; OUT = ROOT/'web'; OUT.mkdir(exist_ok=True)
-CACHE = 'sotay-dieuduong-v1'
+CACHE = 'sotay-dieuduong-v2'
 VAR = {'navy2':'var(--navy2)','A':'var(--A)','B':'var(--B)','C':'var(--C)','D':'var(--D)','E':'var(--E)','F':'var(--F)'}
 css = (ROOT/'web.css').read_text()
 shell = (ROOT/'shell.js').read_text()

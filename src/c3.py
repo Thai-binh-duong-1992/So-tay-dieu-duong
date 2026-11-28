@@ -45,7 +45,7 @@ page('C', 'pci-quay', 'Sau PCI đường động mạch quay: băng ép & theo d
 <div class="num"><span class="n">1</span><div>Ghi giờ đặt băng, thể tích khí ban đầu (theo phòng thông tim). Không tự ý bơm thêm hay tháo.</div></div>
 <div class="num"><span class="n">2</span><div>Bắt đầu xả theo quy trình khoa và hướng dẫn nhà sản xuất, ví dụ sau 1–2 giờ (chụp) hoặc 2 giờ (can thiệp): xả 1–2 mL mỗi 10–15 phút.</div></div>
 <div class="num"><span class="n">3</span><div>Chảy máu khi xả: bơm lại lượng vừa xả (thêm 1–2 mL), chờ 15–30 phút rồi xả lại. Không cầm: báo BS.</div></div>
-<div class="num"><span class="n">4</span><div>Xả hết khí, theo dõi 10–15 phút, tháo băng, dán gạc vô khuẩn; ghi giờ tháo.</div></div>
+<div class="num"><span class="n">4</span><div>Xả hết khí, theo dõi 10–15 phút, tháo băng, dán gạc vô khuẩn (loại băng: {{bang-dan}}); ghi giờ tháo. Bọng nước: {{bong-nuoc}}.</div></div>
 <h3>Theo dõi bàn tay mỗi lần kiểm tra</h3>
 <table class="t plain">
 <tr><td style="width:30%">Màu, nhiệt độ</td><td>So với tay bên kia; tím, trắng, lạnh → báo, xả bớt khí theo y lệnh</td></tr>
