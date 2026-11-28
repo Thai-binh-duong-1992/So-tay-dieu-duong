@@ -61,4 +61,10 @@ REFS = {
  'NICE179': ('National Institute for Health and Care Excellence. Pressure ulcers: prevention and management (CG179). 2014.', 'https://www.nice.org.uk/guidance/cg179'),
  'VASU': ('Vasu N, et al. Epidermal bulla after transradial compression: prevention with a modified patent hemostasis technique. Indian Heart J. 2018;70(Suppl 3):S486–S488.', D+'10.1016/j.ihj.2018.07.013'),
  'BLISTER': ('Morris C. Blisters: identification and treatment in wound care. Wound Essentials. 2008;3:125–127.', 'https://gloshospitals.nhs.uk/media/documents/Blisters_Identification_And_Treatment_In_Wound_Care.pdf'),
+ 'AMINOPL': ('B. Braun. Aminoplasmal 10% Solution for Infusion: Summary of Product Characteristics. Revised 03/11/2025.', 'https://www.medicines.org.uk/emc/product/15230/smpc'),
+ 'KIDMIN': ('Otsuka Pharmaceutical Factory. Kidmin (キドミン輸液) package insert. Revised 05/2026 (2nd ed.). PMDA.', 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/180079_3253414A1030_1_08'),
+ 'LIPOF': ('B. Braun. Lipofundin MCT/LCT 20% emulsion for infusion: Summary of Product Characteristics.', 'https://www.medicines.org.uk/emc/product/15164/smpc'),
+ 'SMOF': ('Fresenius Kabi. SMOFlipid: New Zealand Data Sheet. Revised 07/09/2021.', 'https://medsafe.govt.nz/profs/Datasheet/s/smoflipidinf.pdf'),
+ 'ESPMN22': ('Berger MM, Shenkin A, Schweinlin A, et al. ESPEN micronutrient guideline. Clin Nutr. 2022;41(6):1357–1424.', D+'10.1016/j.clnu.2022.02.015'),
+ 'BAPENB1': ('BPNG, BAPEN, PENG, NPPG. Guidance on thiamine replacement in patients at risk of refeeding syndrome. 2024.', 'https://www.bapen.org.uk/wp-content/uploads/2024/05/guidance-on-thiamine-replacement-in-refeeding-syndrome.pdf'),
 }

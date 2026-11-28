@@ -1,5 +1,5 @@
 // Sổ tay điều dưỡng tim mạch – đọc offline
-const CACHE = 'sotay-dieuduong-v2';
+const CACHE = 'sotay-dieuduong-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './so-tay-dieu-duong-tim-mach.pdf'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));

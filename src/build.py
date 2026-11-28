@@ -4,10 +4,10 @@ import re, sys, json, html, pathlib, io, base64, importlib
 ROOT = pathlib.Path(__file__).parent
 sys.path.insert(0, str(ROOT))
 import c0
-for m in ['c1','c2','c3','c4','c5','c6','c7','c8','c9']:
+for m in ['c1','c2','c3','c4','c5','c6','c7','c8','c9','c10']:
     importlib.import_module(m)
 # chèn trang bổ sung vào đúng phần
-AFTER = {'nuoi-tm':'dich-truyen','cvc':'pvc-cham-soc','bang-dan':'cvc','cham-soc-da':'loet-ep','loet-cham-soc':'cham-soc-da','bong-nuoc':'pci-quay','dinh-duong':'phong-nga','dinh-duong-2':'dinh-duong'}
+AFTER = {'nuoi-tm':'dich-truyen','cvc':'pvc-cham-soc','bang-dan':'cvc','cham-soc-da':'loet-ep','loet-cham-soc':'cham-soc-da','bong-nuoc':'pci-quay','dinh-duong':'phong-nga','dinh-duong-2':'dinh-duong','dd-acid-amin':'nuoi-tm','dd-lipid':'dd-acid-amin','dd-b1':'dd-lipid'}
 _new = [p for p in c0.P if p['id'] in AFTER]
 _old = [p for p in c0.P if p['id'] not in AFTER]
 for p in _new:
