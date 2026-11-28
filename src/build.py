@@ -4,10 +4,10 @@ import re, sys, json, html, pathlib, io, base64, importlib
 ROOT = pathlib.Path(__file__).parent
 sys.path.insert(0, str(ROOT))
 import c0
-for m in ['c1','c2','c3','c4','c5','c6','c7','c8','c9','c10']:
+for m in ['c1','c2','c3','c4','c5','c6','c7','c8','c9','c10','c11']:
     importlib.import_module(m)
 # chèn trang bổ sung vào đúng phần
-AFTER = {'nuoi-tm':'dich-truyen','cvc':'pvc-cham-soc','bang-dan':'cvc','cham-soc-da':'loet-ep','loet-cham-soc':'cham-soc-da','bong-nuoc':'pci-quay','dinh-duong':'phong-nga','dinh-duong-2':'dinh-duong','dd-acid-amin':'nuoi-tm','dd-lipid':'dd-acid-amin','dd-b1':'dd-lipid'}
+AFTER = {'nuoi-tm':'dich-truyen','cvc':'pvc-cham-soc','bang-dan':'cvc','cham-soc-da':'loet-ep','loet-cham-soc':'cham-soc-da','bong-nuoc':'pci-quay','dinh-duong':'phong-nga','dinh-duong-2':'dinh-duong','dd-acid-amin':'nuoi-tm','dd-lipid':'dd-acid-amin','dd-b1':'dd-lipid','chong-dong':'an-toan-thuoc','tao-nhip-tam':'nhip-nhanh-xu-tri','may-tao-nhip':'pci-than','dot-quy-cs':'dot-quy-tsh','soc-dien':'may-tao-nhip','choc-mnt':'soc-dien','truyen-mau':'tuong-ky-2','niv':'oxy','me-sang':'phong-nga'}
 _new = [p for p in c0.P if p['id'] in AFTER]
 _old = [p for p in c0.P if p['id'] not in AFTER]
 for p in _new:
@@ -35,7 +35,7 @@ RN = {k:i+1 for i,k in enumerate(order)}
 # ---- bố cục trang PDF
 REFS_PER_PAGE = 16
 nref_pages = (len(order)+REFS_PER_PAGE-1)//REFS_PER_PAGE
-TOC_PAGES = 2
+TOC_PAGES = 3
 pno = {}
 n = 1  # bìa
 n += 1; pno['cach-dung'] = n  # trang 2 = cách dùng (đứng đầu P)
@@ -103,9 +103,9 @@ for s in 'MABCDEF':
     if s=='F': items = items + [dict(id='tai-lieu', title='Tài liệu tham khảo'), dict(id='qr', title='Mã QR: bản web & bản PDF')]
     rows = ''.join(f'<li><a href="#{p["id"]}"><span>{html.escape(p["title"])}</span><i></i><b>{pno[p["id"]]}</b></a></li>' for p in items)
     toc_groups.append(f'<div class="tg" style="--c:{COL[SECS[s][1]]}"><p class="tgh"><span class="sq">{"" if s=="M" else s}</span>{SECS[s][0]}</p><ul>{rows}</ul></div>')
-half = 4  # M,A,B,C | D,E,F
-pages.append(frame(toc_start, 'M', 'Mục lục', ''.join(toc_groups[:half]), 'toc'))
-pages.append(frame(toc_start+1, 'M', 'Mục lục (tiếp)', ''.join(toc_groups[half:]), 'toc'))
+splits = [(0,3),(3,5),(5,7)]  # M,A,B | C,D | E,F
+for j,(a,b) in enumerate(splits):
+    pages.append(frame(toc_start+j, 'M', 'Mục lục' + (' (tiếp)' if j else ''), ''.join(toc_groups[a:b]), 'toc'))
 for p in P[1:]:
     pages.append(frame(pno[p['id']], p['sec'], p['title'], sub(p['html'])).replace('<section class="page', f'<section id="{p["id"]}" class="page', 1))
 for i in range(nref_pages):
