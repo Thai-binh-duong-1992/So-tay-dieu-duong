@@ -84,4 +84,6 @@ REFS = {
  'NICE103': ('National Institute for Health and Care Excellence. Delirium: prevention, diagnosis and management in hospital and long-term care (CG103). 2010, cập nhật 2023.', 'https://www.nice.org.uk/guidance/cg103'),
  'CAM90': ('Inouye SK, van Dyck CH, Alessi CA, et al. Clarifying confusion: the confusion assessment method. A new method for detection of delirium. Ann Intern Med. 1990;113(12):941–948.', D+'10.7326/0003-4819-113-12-941'),
  'FOURAT': ('Bellelli G, Morandi A, Davis DH, et al. Validation of the 4AT, a new instrument for rapid delirium screening: a study in 234 hospitalised older people. Age Ageing. 2014;43(4):496–502.', D+'10.1093/ageing/afu021'),
+ 'SSC21': ('Evans L, Rhodes A, Alhazzani W, et al. Surviving sepsis campaign: international guidelines for management of sepsis and septic shock 2021. Intensive Care Med. 2021;47(11):1181–1247.', D+'10.1007/s00134-021-06506-y'),
+ 'CDCBC': ('CDC. Preventing Adult Blood Culture Contamination: A Quality Tool for Clinical Laboratory Professionals (collection of blood cultures). Cập nhật 03/2026.', 'https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html'),
 }

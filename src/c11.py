@@ -178,3 +178,26 @@ Có thể dùng thang 4AT tại giường (≥4 điểm: nghi mê sảng)<sup cl
 <tr><td>Thiết bị, thuốc</td><td>Rút sớm sonde tiểu, dây không cần; hạn chế an thần, benzodiazepin, kháng cholinergic; không trói BN thường quy</td></tr></table>
 <div class="box warn"><span class="lab">Khi BN lú lẫn mới xuất hiện</span>Báo BS: tìm nguyên nhân (thiếu oxy, hạ/tăng đường huyết, hạ natri, nhiễm khuẩn, bí tiểu, đau, thuốc, đột quỵ mới). Bảo vệ đường vào mạch máu, băng ép (người ngồi cạnh, che chắn), phòng ngã ({{phong-nga}}). Nói chậm, bình tĩnh, không tranh cãi; thuốc an thần chỉ theo y lệnh khi BN nguy hiểm cho bản thân.</div>
 ''')
+
+page('D', 'cay-mau', 'Cấy máu khi nghi nhiễm khuẩn huyết', '''
+<div class="box key"><span class="lab">Nguyên tắc</span><ul>
+<li>Lấy máu cấy <b>trước khi dùng kháng sinh</b> nếu việc này không làm chậm kháng sinh quá 45 phút<sup class="rf">[[SSC21]]</sup></li>
+<li>Sốc nhiễm khuẩn hoặc nghi ngờ cao: kháng sinh ngay, tốt nhất trong 1 giờ; nghi nhiễm khuẩn huyết chưa sốc: trong 3 giờ<sup class="rf">[[SSC21]]</sup>. <b>Không để chờ cấy máu làm trễ kháng sinh</b></li>
+</ul></div>
+<table class="t">
+<tr><th style="width:27%">Nội dung</th><th>Cách làm<sup class="rf">[[CDCBC]]</sup></th></tr>
+<tr><td>Số bộ cấy</td><td>Ít nhất <b>2 bộ</b> (mỗi bộ gồm 1 chai hiếu khí + 1 chai kỵ khí) trong cùng đợt, từ <b>2 vị trí chọc tĩnh mạch ngoại vi khác nhau</b> (tay phải, tay trái)</td></tr>
+<tr><td>Lượng máu</td><td>Khoảng <b>20 mL mỗi bộ</b> (10 mL mỗi chai); lượng máu là yếu tố quan trọng nhất quyết định dương tính. Theo vạch chai của hãng</td></tr>
+<tr><td>Lấy từ đâu</td><td>Ưu tiên <b>chọc tĩnh mạch ngoại vi</b> (nhiễm tạp thấp hơn lấy qua catheter). Không lấy từ đường truyền sẵn có, trừ khi nghi nhiễm khuẩn do catheter: khi đó lấy <b>một bộ từ catheter và một bộ từ TM ngoại vi</b>, ghi rõ nguồn trên chai ({{cvc}})</td></tr>
+</table>
+<h3>Quy trình lấy máu vô khuẩn</h3>
+<div class="num"><span class="n">1</span><div>Vệ sinh tay, mang găng sạch (găng vô khuẩn nếu phải sờ lại vị trí chọc sau khi sát khuẩn). Chuẩn bị đủ chai, kim, bơm tiêm/ống kim cánh bướm, dung dịch sát khuẩn <b>trước khi</b> bắt đầu.</div></div>
+<div class="num"><span class="n">2</span><div>Sát khuẩn da bằng dung dịch có cồn (cồn 70% hoặc chlorhexidine–cồn theo quy định khoa), <b>để khô hoàn toàn</b>, không sờ lại vị trí đã sát khuẩn. Thời gian tiếp xúc theo hướng dẫn nhà sản xuất <span class="ck">ĐỐI CHIẾU</span>.</div></div>
+<div class="num"><span class="n">3</span><div>Mở nắp chai, <b>sát khuẩn nắp cao su bằng cồn 70%</b>, để khô. Chọc tĩnh mạch, lấy máu trực tiếp vào chai hoặc bơm tiêm rồi bơm vào chai bằng kim mới.</div></div>
+<div class="num"><span class="n">4</span><div>Trộn nhẹ bằng cách đảo chai; dán nhãn: họ tên, mã BN, giờ lấy, vị trí lấy, người lấy, đã/chưa dùng kháng sinh. Không dán che mã vạch.</div></div>
+<div class="num"><span class="n">5</span><div><b>Chuyển ngay đến khoa xét nghiệm</b>; không để tủ lạnh. Chưa chuyển được: giữ ở nhiệt độ phòng theo quy định khoa xét nghiệm <span class="ck">ĐỐI CHIẾU</span>.</div></div>
+<div class="box warn"><span class="lab">Sai sót hay gặp</span><ul>
+<li>Lấy sau khi đã dùng kháng sinh; chỉ lấy một bộ; thiếu máu trong chai; lấy từ đường truyền sẵn có hoặc cả hai bộ cùng một vị trí; cồn chưa khô; chạm lại vị trí đã sát khuẩn</li>
+</ul></div>
+<p class="small">Mục tiêu chất lượng: tỷ lệ cấy nhiễm tạp <b>≤3%</b>, nhiều khoa đạt &lt;1% khi tuân thủ quy trình<sup class="rf">[[CDCBC]]</sup>. Cấy máu cùng bộ xét nghiệm khác: lactat, công thức máu, CRP/procalcitonin, khí máu theo y lệnh ({{news2}}). Báo BS ngay khi xét nghiệm báo cấy dương tính.</p>
+''')
