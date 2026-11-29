@@ -201,3 +201,19 @@ page('D', 'cay-mau', 'Cấy máu khi nghi nhiễm khuẩn huyết', '''
 </ul></div>
 <p class="small">Mục tiêu chất lượng: tỷ lệ cấy nhiễm tạp <b>≤3%</b>, nhiều khoa đạt &lt;1% khi tuân thủ quy trình<sup class="rf">[[CDCBC]]</sup>. Cấy máu cùng bộ xét nghiệm khác: lactat, công thức máu, CRP/procalcitonin, khí máu theo y lệnh ({{news2}}). Báo BS ngay khi xét nghiệm báo cấy dương tính.</p>
 ''')
+
+page('B', 'nkh-gio-dau', 'Nhiễm khuẩn huyết: việc điều dưỡng trong giờ đầu', '''
+<div class="box warn"><span class="lab">Cấp cứu: bắt đầu ngay, không chờ</span>Nhiễm khuẩn huyết và sốc nhiễm khuẩn là cấp cứu; điều trị và hồi sức bắt đầu ngay khi nhận ra<sup class="rf">[[SSC21]]</sup>. BN suy tim, người già, suy thận dễ biến chuyển nhanh.</div>
+<h3>Nhận biết sớm</h3>
+<p class="small">Nghi ngờ khi có ổ nhiễm khuẩn (phổi, tiết niệu, da–mô mềm, ổ bụng, catheter, vết mổ, vết chọc mạch) kèm sốt hoặc hạ nhiệt độ, rét run, mạch nhanh, thở nhanh, tụt HA, lơ mơ, tiểu ít, da nổi vân tím. Điểm cảnh báo sớm tăng ({{news2}}) hoặc có tiêu chí thay đổi tri giác, HA thấp: báo BS ngay. <b>Không dùng riêng qSOFA</b> làm công cụ sàng lọc duy nhất<sup class="rf">[[SSC21]]</sup>.</p>
+<table class="t">
+<tr><th style="width:29%">Việc</th><th>Chi tiết điều dưỡng<sup class="rf">[[SSC21]]</sup></th></tr>
+<tr><td>Đường truyền, monitor</td><td>Ít nhất 1–2 đường truyền lớn; monitor liên tục, SpO₂, HA mỗi 15 phút khi chưa ổn; đặt sonde tiểu đo nước tiểu theo giờ khi có y lệnh ({{sonde-tieu}})</td></tr>
+<tr><td>Lactat</td><td>Lấy máu <b>lactat</b> sớm (BS đề nghị đo ở BN nghi nhiễm khuẩn huyết); lactat cao: BS có thể làm lại để theo dõi đáp ứng hồi sức. Lấy cùng lúc với cấy máu ({{cay-mau}})</td></tr>
+<tr><td>Cấy máu, ổ nhiễm khuẩn</td><td>Cấy máu trước kháng sinh nếu không làm chậm quá 45 phút; thêm đờm, nước tiểu, dịch vết thương, mủ theo y lệnh</td></tr>
+<tr><td>Kháng sinh</td><td>Sốc hoặc nghi ngờ cao: <b>ngay, tốt nhất trong 1 giờ</b>; nghi nhiễm khuẩn huyết chưa sốc: trong 3 giờ kể từ lúc nhận ra. Tương kỵ, tốc độ pha truyền: {{tuong-ky-2}}. Ghi giờ nhận ra và giờ dùng liều đầu</td></tr>
+<tr><td>Dịch truyền</td><td>BS chỉ định bù dịch tinh thể: gợi ý <b>ít nhất 30 mL/kg trong 3 giờ đầu</b> khi có giảm tưới máu hoặc sốc. Với BN suy tim hoặc thừa dịch, thể tích và tốc độ <b>theo y lệnh từng đợt</b>: truyền từng bolus, đánh giá lại sau mỗi lần</td></tr>
+<tr><td>Đánh giá đáp ứng</td><td>Mạch, HA, SpO₂, nước tiểu, tri giác; nghe phổi, ran ẩm, khó thở tăng (quá tải); <b>thời gian đổ đầy mao mạch</b> là chỉ số bổ sung đánh giá tưới máu; BS có thể dùng nâng chân thụ động, siêu âm tim</td></tr>
+<tr><td>Vận mạch</td><td>Mục tiêu ban đầu <b>HA trung bình (MAP) 65 mmHg</b> khi đang dùng vận mạch. Pha, cài bơm, thoát mạch: {{van-mach}}</td></tr></table>
+<div class="box key"><span class="lab">Báo BS ngay khi</span>HATT &lt;90 hoặc MAP &lt;65 sau bù dịch; lactat tăng; SpO₂ giảm, thở nhanh hơn; lơ mơ hơn; nước tiểu &lt;0,5 mL/kg/giờ kéo dài; da lạnh, nổi vân tím; ổ nhiễm khuẩn cần xử trí (mủ, catheter nhiễm khuẩn). Rút catheter nghi nhiễm theo y lệnh ({{cvc}}).</div>
+''')
