@@ -217,3 +217,27 @@ page('B', 'nkh-gio-dau', 'Nhiễm khuẩn huyết: việc điều dưỡng trong
 <tr><td>Vận mạch</td><td>Mục tiêu ban đầu <b>HA trung bình (MAP) 65 mmHg</b> khi đang dùng vận mạch. Pha, cài bơm, thoát mạch: {{van-mach}}</td></tr></table>
 <div class="box key"><span class="lab">Báo BS ngay khi</span>HATT &lt;90 hoặc MAP &lt;65 sau bù dịch; lactat tăng; SpO₂ giảm, thở nhanh hơn; lơ mơ hơn; nước tiểu &lt;0,5 mL/kg/giờ kéo dài; da lạnh, nổi vân tím; ổ nhiễm khuẩn cần xử trí (mủ, catheter nhiễm khuẩn). Rút catheter nghi nhiễm theo y lệnh ({{cvc}}).</div>
 ''')
+
+page('D', 'thong-khi-chai', 'Truyền dịch: thông khí chai, van xanh & bầu đếm giọt', '''
+<div class="box key"><span class="lab">3 điều cần nhớ</span><ul>
+<li><b>Van khí chỉ mở khi truyền chai cứng</b> (thủy tinh, nhựa cứng); <b>túi mềm: để đóng</b></li>
+<li><b>Đã có van xanh thì không đâm thêm kim</b> vào chai</li>
+<li>Mức dịch trong bầu đếm giọt khoảng <b>1/3–1/2</b></li></ul></div>
+<h3>Vì sao chai cứng không chảy nếu không thông khí</h3>
+<p class="small">Mỗi giọt rời chai phải có một thể tích khí vào thay chỗ. Chai cứng không xẹp lại được, không có đường cho khí vào thì áp suất trong chai thấp hơn khí quyển, lực hút cân bằng sức nặng cột dịch nên dịch <b>ngừng hoặc chảy rất chậm</b>.</p>
+<table class="t">
+<tr><th style="width:24%">Cách thông khí</th><th>Cách làm và lưu ý</th></tr>
+<tr><td>Van xanh (nắp xanh lá)</td><td>Nằm trên đầu đâm chai, cạnh bầu đếm giọt (phần trong suốt bên dưới). Có lỗ nhỏ, thường kèm <b>màng lọc vi khuẩn</b>, cho không khí vô khuẩn vào chai. <b>Chai cứng: mở</b> sau khi đâm chai, mồi dây, kiểm tra dịch chảy. <b>Túi mềm: đóng</b> (mở thì dịch rỉ ngược ra lỗ khí, khí có thể vào dây)</td></tr>
+<tr><td>Kim thông khí</td><td>Chỉ khi dây <b>không có van khí</b> (dây cũ, dây chỉ dùng túi mềm) mà phải truyền chai cứng: đâm kim vô khuẩn vào chai thay van</td></tr></table>
+<div class="box warn"><span class="lab">Đã có van xanh: không đâm kim thêm</span>Hai cách cùng làm một việc, chỉ cần một. Kim qua nút chai không có màng lọc vi khuẩn như van xanh nên <b>tăng nguy cơ nhiễm khuẩn dịch truyền</b>, nhất là kim dùng lại hoặc kim bẩn. Bầu đếm giọt giữ khí không xuống dây, nhưng <b>chai cạn sát mà không khóa dây kịp</b> vẫn có thể có khí vào dây: khóa dây trước khi cạn.</div>
+<h3>Bầu đếm giọt có 4 tác dụng</h3>
+<table class="t">
+<tr><th style="width:24%">Tác dụng</th><th>Ghi chú</th></tr>
+<tr><td>Tính tốc độ</td><td>Đếm số giọt trong 1 phút rồi quy ra mL/giờ; dây thường <b>20 giọt/mL</b>, dây trẻ em (microdrip) <b>60 giọt/mL</b> ({{truyen-dich}})</td></tr>
+<tr><td>Bẫy khí</td><td>Khí lẫn trong dịch nổi lên phần trên bầu. Giữ mức dịch 1/3–1/2: <b>để đầy</b> thì không đếm được giọt, <b>quá ít</b> thì khí dễ xuống dây</td></tr>
+<tr><td>Xác nhận dòng chảy, giảm tia</td><td>Thấy giọt rơi là dịch đang đi (phát hiện sớm khi ngừng chảy); dòng đều, không xối đột ngột xuống BN</td></tr></table>
+<div class="box note"><span class="lab">Đã thông khí mà dịch vẫn không chảy: kiểm tra</span><ul>
+<li><b>Van xanh, đầu đâm chai</b>: nắp xanh chưa mở hẳn hoặc tắc màng lọc; đầu đâm chưa xuyên hết nút cao su</li>
+<li><b>Dây, chai</b>: dây gập, kẹp chưa mở; chai đặt quá thấp</li>
+<li><b>Kim, mạch</b>: kim/catheter tắc cục máu đông, mạch co thắt, kim sát thành mạch ({{pvc-cham-soc}})</li></ul></div>
+''')
