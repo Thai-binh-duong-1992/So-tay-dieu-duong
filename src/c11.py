@@ -241,3 +241,24 @@ page('D', 'thong-khi-chai', 'Truyền dịch: thông khí chai, van xanh & bầu
 <li><b>Dây, chai</b>: dây gập, kẹp chưa mở; chai đặt quá thấp</li>
 <li><b>Kim, mạch</b>: kim/catheter tắc cục máu đông, mạch co thắt, kim sát thành mạch ({{pvc-cham-soc}})</li></ul></div>
 ''')
+
+page('B', 'van-mach-nt', 'Vận mạch: nguyên tắc truyền, dịch đuổi & đổi bơm', '''
+<div class="box warn"><span class="lab">Vận mạch có thời gian bán thải ngắn</span>Vài phút gián đoạn hoặc một nhát thuốc dồn có thể làm HA tụt hoặc vọt. Mục tiêu ban đầu <b>MAP 65 mmHg</b> khi đang dùng vận mạch<sup class="rf">[[SSC21]]</sup>; liều và mục tiêu cụ thể theo y lệnh. Thuốc nguy cơ cao: hai người kiểm tra độc lập khi pha, cài bơm, đổi liều<sup class="rf">[[ISMP]]</sup>.</div>
+<table class="t">
+<tr><th style="width:25%">Nguyên tắc</th><th>Cách làm</th></tr>
+<tr><td>Pha và dán nhãn</td><td>Dùng <b>nồng độ chuẩn</b> của khoa để giảm sai sót; dung môi mặc định NaCl 0,9% khi truyền ngoại vi<sup class="rf">[[FERN25]]</sup>. Nhãn ghi thuốc, nồng độ, giờ pha, người pha; đối chiếu liều µg/kg/phút với mL/giờ trên bơm ({{bom-tiem}})</td></tr>
+<tr><td>Đường truyền</td><td>Ưu tiên TM trung tâm, <b>nhưng không để chờ đặt đường trung tâm làm chậm hồi sức</b>: truyền ngoại vi ngắn ngày, theo dõi sát được ghi nhận khá an toàn (thoát mạch khoảng 3%, hiếm hoại tử)<sup class="rf">[[TIAN20]]</sup>; kiểm tra vị trí kim mỗi giờ ({{van-mach}})</td></tr>
+<tr><td>Đường riêng, không bolus</td><td>Dành riêng một đường (hoặc một nòng) cho vận mạch; <b>không bơm thuốc, xả, rửa, đẩy nhanh qua đường này</b> vì đẩy thuốc vào BN thành một nhát; không đo HA hoặc lấy máu ở tay đang truyền</td></tr></table>
+<h3>Dịch đuổi (dịch mang thuốc)</h3>
+<div class="box key"><ul>
+<li><b>Mục đích</b>: một dòng dịch chạy liên tục (thường NaCl 0,9%) nối chung với đường vận mạch qua khóa ba ngả/chạc Y, để đẩy thuốc đến BN đều và nhanh. Thiếu dịch đuổi hoặc dây dài, thể tích chết lớn thì thuốc đến BN chậm sau khi đổi liều, rồi có thể dồn khi dòng tăng</li>
+<li>Tốc độ dịch đuổi do BS chỉ định, <b>giữ cố định</b>: không tự tăng, giảm, khóa, xả nhanh hoặc dừng đường dịch đuổi; ghi tốc độ trong hồ sơ <span class="ck">ĐỐI CHIẾU</span></li>
+<li>Dây ngắn, ít đầu nối; kẹp/khóa ba ngả đúng chiều; kiểm tra không gập dây, không chạy hết dịch đuổi</li>
+<li>Tính thể tích dịch đuổi vào <b>bilan dịch</b>; BN suy tim, thừa dịch: báo BS khi lượng dịch mang tổng cộng đáng kể ({{bilan-dich}})</li></ul></div>
+<h3>Đổi bơm tiêm, chỉnh liều, cai thuốc</h3>
+<ul>
+<li><b>Pha sẵn bơm kế tiếp</b>, lắp vào bơm thứ hai, mồi dây; khi bơm cũ gần hết, <b>đổi nhanh</b> sang bơm mới cùng tốc độ. Thử nghiệm ngẫu nhiên: đổi nhanh gây dao động HA ít hơn kiểu "chạy hai bơm cùng lúc" (25,6% so với 39,7% lần đổi có MAP lệch &gt;15 mmHg)<sup class="rf">[[POIROUX20]]</sup>. Bơm có chế độ nối tiếp tự động giảm tụt MAP so với đổi tay<sup class="rf">[[GREAU15]]</sup></li>
+<li>Theo dõi HA liên tục hoặc mỗi 2–5 phút trong và sau mỗi lần đổi; sẵn sàng báo BS</li>
+<li>Chỉnh liều <b>từng bước nhỏ</b> theo y lệnh, HA mỗi 5–15 phút khi chỉnh; giảm liều dần khi cai, <b>không ngừng đột ngột</b>; ghi giờ, liều, HA mỗi lần chỉnh</li>
+<li>Báo BS ngay khi: HA không đạt mục tiêu dù tăng liều, nhịp nhanh hoặc loạn nhịp mới, đau ngực, đầu chi lạnh tím, nước tiểu ít, nghi thoát mạch ({{nkh-gio-dau}})</li></ul>
+''')

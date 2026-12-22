@@ -86,4 +86,8 @@ REFS = {
  'FOURAT': ('Bellelli G, Morandi A, Davis DH, et al. Validation of the 4AT, a new instrument for rapid delirium screening: a study in 234 hospitalised older people. Age Ageing. 2014;43(4):496–502.', D+'10.1093/ageing/afu021'),
  'SSC21': ('Evans L, Rhodes A, Alhazzani W, et al. Surviving sepsis campaign: international guidelines for management of sepsis and septic shock 2021. Intensive Care Med. 2021;47(11):1181–1247.', D+'10.1007/s00134-021-06506-y'),
  'CDCBC': ('CDC. Preventing Adult Blood Culture Contamination: A Quality Tool for Clinical Laboratory Professionals (collection of blood cultures). Cập nhật 03/2026.', 'https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html'),
+ 'TIAN20': ('Tian DH, Smyth C, Keijzers G, et al. Safety of peripheral administration of vasopressor medications: a systematic review. Emerg Med Australas. 2020;32(2):220–227.', D+'10.1111/1742-6723.13406'),
+ 'FERN25': ('Fernández-Ginés FD, Gómez Sánchez MT, Sánchez Valera M, et al. Safe administration of noradrenaline by the peripheral route: a systematic review. Farm Hosp. 2025;49(1):T46–T52.', D+'10.1016/j.farma.2024.07.004'),
+ 'POIROUX20': ('Poiroux L, Le Roy C, Ramelet AS, et al. Minimising haemodynamic lability during changeover of syringes infusing norepinephrine in adult critical care patients: a multicentre randomised controlled trial. Br J Anaesth. 2020;125(4):622–628.', D+'10.1016/j.bja.2020.06.041'),
+ 'GREAU15': ('Greau E, Lascarrou JB, Le Thuaut A, et al. Automatic versus manual changeovers of norepinephrine infusion pumps in critically ill adults: a prospective controlled study. Ann Intensive Care. 2015;5(1):40.', D+'10.1186/s13613-015-0083-7'),
 }
