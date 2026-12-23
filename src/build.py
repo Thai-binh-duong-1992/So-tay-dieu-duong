@@ -17,7 +17,7 @@ c0.P[:] = _old
 from refs import REFS
 P, SECS = c0.P, c0.SECS
 
-VERSION = 'Phiên bản 11/2026'
+VERSION = 'Phiên bản 12/2026'
 WEB_URL = 'https://thai-binh-duong-1992.github.io/So-tay-dieu-duong/'
 PDF_NAME = 'so-tay-dieu-duong-tim-mach.pdf'
 TITLE = 'Sổ tay điều dưỡng tim mạch'
