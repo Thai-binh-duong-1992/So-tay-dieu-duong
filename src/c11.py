@@ -214,8 +214,8 @@ page('B', 'nkh-gio-dau', 'Nhiễm khuẩn huyết: việc điều dưỡng trong
 <tr><td>Kháng sinh</td><td>Sốc hoặc nghi ngờ cao: <b>ngay, tốt nhất trong 1 giờ</b>; nghi nhiễm khuẩn huyết chưa sốc: trong 3 giờ kể từ lúc nhận ra. Tương kỵ, tốc độ pha truyền: {{tuong-ky-2}}. Ghi giờ nhận ra và giờ dùng liều đầu</td></tr>
 <tr><td>Dịch truyền</td><td>BS chỉ định bù dịch tinh thể: gợi ý <b>ít nhất 30 mL/kg trong 3 giờ đầu</b> khi có giảm tưới máu hoặc sốc. Với BN suy tim hoặc thừa dịch, thể tích và tốc độ <b>theo y lệnh từng đợt</b>: truyền từng bolus, đánh giá lại sau mỗi lần</td></tr>
 <tr><td>Đánh giá đáp ứng</td><td>Mạch, HA, SpO₂, nước tiểu, tri giác; nghe phổi, ran ẩm, khó thở tăng (quá tải); <b>thời gian đổ đầy mao mạch</b> là chỉ số bổ sung đánh giá tưới máu; BS có thể dùng nâng chân thụ động, siêu âm tim</td></tr>
-<tr><td>Vận mạch</td><td>Mục tiêu ban đầu <b>HA trung bình (MAP) 65 mmHg</b> khi đang dùng vận mạch. Pha, cài bơm, thoát mạch: {{van-mach}}</td></tr></table>
-<div class="box key"><span class="lab">Báo BS ngay khi</span>HATT &lt;90 hoặc MAP &lt;65 sau bù dịch; lactat tăng; SpO₂ giảm, thở nhanh hơn; lơ mơ hơn; nước tiểu &lt;0,5 mL/kg/giờ kéo dài; da lạnh, nổi vân tím; ổ nhiễm khuẩn cần xử trí (mủ, catheter nhiễm khuẩn). Rút catheter nghi nhiễm theo y lệnh ({{cvc}}).</div>
+<tr><td>Vận mạch</td><td>Mục tiêu ban đầu <b>HA trung bình (MAP) 65 mmHg</b>; BN từ 65 tuổi: gợi ý <b>60–65 mmHg</b><sup class="rf">[[SSC26]]</sup>. Pha, cài bơm, thoát mạch: {{van-mach}}</td></tr></table>
+<div class="box key"><span class="lab">Báo BS ngay khi</span>HATT &lt;90 hoặc MAP &lt;65 (hoặc dưới đích trong y lệnh) sau bù dịch; lactat tăng; SpO₂ giảm, thở nhanh hơn; lơ mơ hơn; nước tiểu &lt;0,5 mL/kg/giờ kéo dài; da lạnh, nổi vân tím; ổ nhiễm khuẩn cần xử trí (mủ, catheter nhiễm khuẩn). Rút catheter nghi nhiễm theo y lệnh ({{cvc}}).</div>
 ''')
 
 page('D', 'thong-khi-chai', 'Truyền dịch: thông khí chai, van xanh & bầu đếm giọt', '''
@@ -243,7 +243,7 @@ page('D', 'thong-khi-chai', 'Truyền dịch: thông khí chai, van xanh & bầu
 ''')
 
 page('B', 'van-mach-nt', 'Vận mạch: nguyên tắc truyền, dịch đuổi & đổi bơm', '''
-<div class="box warn"><span class="lab">Vận mạch có thời gian bán thải ngắn</span>Vài phút gián đoạn hoặc một nhát thuốc dồn có thể làm HA tụt hoặc vọt. Mục tiêu ban đầu <b>MAP 65 mmHg</b> khi đang dùng vận mạch<sup class="rf">[[SSC21]]</sup>; liều và mục tiêu cụ thể theo y lệnh. Thuốc nguy cơ cao: hai người kiểm tra độc lập khi pha, cài bơm, đổi liều<sup class="rf">[[ISMP]]</sup>.</div>
+<div class="box warn"><span class="lab">Vận mạch có thời gian bán thải ngắn</span>Vài phút gián đoạn hoặc một nhát thuốc dồn có thể làm HA tụt hoặc vọt. Mục tiêu ban đầu trong sốc nhiễm khuẩn: <b>MAP 65 mmHg</b>; BN từ 65 tuổi gợi ý <b>60–65 mmHg</b><sup class="rf">[[SSC26]]</sup>; liều và mục tiêu cụ thể theo y lệnh. Thuốc nguy cơ cao: hai người kiểm tra độc lập khi pha, cài bơm, đổi liều<sup class="rf">[[ISMP]]</sup>.</div>
 <table class="t">
 <tr><th style="width:25%">Nguyên tắc</th><th>Cách làm</th></tr>
 <tr><td>Pha và dán nhãn</td><td>Dùng <b>nồng độ chuẩn</b> của khoa để giảm sai sót; dung môi mặc định NaCl 0,9% khi truyền ngoại vi<sup class="rf">[[FERN25]]</sup>. Nhãn ghi thuốc, nồng độ, giờ pha, người pha; đối chiếu liều µg/kg/phút với mL/giờ trên bơm ({{bom-tiem}})</td></tr>

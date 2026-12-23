@@ -224,12 +224,12 @@ page('B', 'nhip-nhanh-xu-tri', 'Nhịp nhanh: Valsalva, adenosine, sốc điện
 page('B', 'van-mach', 'Thuốc vận mạch, tăng co bóp & thoát mạch', '''
 <table class="t">
 <tr><th style="width:22%">Thuốc</th><th>Liều thường dùng (theo y lệnh)</th><th style="width:36%">Lưu ý</th></tr>
-<tr><td>Noradrenaline</td><td>0,05–0,5 µg/kg/phút (có thể hơn)</td><td>Vận mạch chính trong sốc; ưu tiên TM trung tâm</td></tr>
+<tr><td>Noradrenaline</td><td>0,2–1,0 µg/kg/phút; thường khởi đầu thấp, khoảng 0,05, rồi tăng dần theo MAP</td><td>Vận mạch chính trong sốc; ưu tiên TM trung tâm</td></tr>
 <tr><td>Adrenaline</td><td>0,05–0,5 µg/kg/phút</td><td>Nhịp nhanh, tăng lactat</td></tr>
 <tr><td>Dobutamine</td><td>2–20 µg/kg/phút</td><td>Tăng co bóp; có thể tụt HA, nhịp nhanh, loạn nhịp</td></tr>
 <tr><td>Dopamine</td><td>3–5 µg/kg/phút tác dụng tăng co; &gt;5 co mạch</td><td>Nhiều loạn nhịp hơn noradrenaline</td></tr>
 <tr><td>Milrinone</td><td>0,375–0,75 µg/kg/phút</td><td>Tụt HA; giảm liều khi suy thận</td></tr></table>
-<p class="small">Khoảng liều theo ESC 2021 suy tim<sup class="rf">[[ESCHF21]]</sup>. Cách tính mL/giờ: {{bom-tiem}}.</p>
+<p class="small">Khoảng liều theo ESC 2021 suy tim<sup class="rf">[[ESCHF21]]</sup>; liều khởi đầu noradrenaline theo thực hành hồi sức. Cách tính mL/giờ: {{bom-tiem}}.</p>
 <div class="box key"><span class="lab">Nguyên tắc truyền thuốc vận mạch</span><ul>
 <li>Đường truyền <b>riêng</b>, không bơm thuốc khác hay đẩy nhanh qua đường này (gây bolus vận mạch)</li>
 <li>Bơm tiêm điện; dán nhãn nồng độ; <b>pha sẵn bơm kế tiếp</b>, thay nối tiếp nhanh để không gián đoạn</li>

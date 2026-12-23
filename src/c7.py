@@ -21,7 +21,7 @@ page('F', 'ngung-tim', 'Ngừng tuần hoàn trên khoa: vai trò điều dưỡ
 <p class="small">Đường TM trước; trong xương khi không đặt được TM<sup class="rf">[[ALS25]]</sup>. Tìm nguyên nhân hồi phục được (5H–5T): giảm thể tích, thiếu oxy, H⁺ toan, hạ/tăng kali, hạ thân nhiệt · tràn khí màng phổi áp lực, chèn ép tim, ngộ độc, thuyên tắc phổi, huyết khối mạch vành.</p>
 <div class="box key"><span class="lab">Phân vai điều dưỡng</span>Người 1–2: ép tim luân phiên · Người 3: đường thở, bóng · Người 4: máy sốc, monitor · Người 5: thuốc, đường truyền · Người 6: <b>ghi chép</b> (giờ bắt đầu, mỗi lần sốc, thuốc, nhịp mỗi 2 phút) và bấm giờ.</div>
 <h3>Sau khi có mạch trở lại</h3>
-<p class="small">Giữ HA trung bình ≥65 mmHg, SpO₂ 92–98%, ECG 12 chuyển đạo (tìm ST chênh lên → can thiệp mạch vành), đường huyết, nhiệt độ; chuyển hồi sức<sup class="rf">[[ALS25]]</sup>. Kiểm tra, bổ sung xe cấp cứu ngay sau đó.</p>
+<p class="small">Giữ HA trung bình ≥65 mmHg, SpO₂ 90–98%, ECG 12 chuyển đạo (tìm ST chênh lên → can thiệp mạch vành), đường huyết, nhiệt độ; chuyển hồi sức<sup class="rf">[[ALS25]]</sup>. Kiểm tra, bổ sung xe cấp cứu ngay sau đó.</p>
 ''')
 
 page('F', 'phan-ve', 'Phản vệ: nhận biết & xử trí ban đầu', '''
