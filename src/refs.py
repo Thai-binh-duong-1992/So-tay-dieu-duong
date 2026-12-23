@@ -91,4 +91,7 @@ REFS = {
  'FERN25': ('Fernández-Ginés FD, Gómez Sánchez MT, Sánchez Valera M, et al. Safe administration of noradrenaline by the peripheral route: a systematic review. Farm Hosp. 2025;49(1):T46–T52.', D+'10.1016/j.farma.2024.07.004'),
  'POIROUX20': ('Poiroux L, Le Roy C, Ramelet AS, et al. Minimising haemodynamic lability during changeover of syringes infusing norepinephrine in adult critical care patients: a multicentre randomised controlled trial. Br J Anaesth. 2020;125(4):622–628.', D+'10.1016/j.bja.2020.06.041'),
  'GREAU15': ('Greau E, Lascarrou JB, Le Thuaut A, et al. Automatic versus manual changeovers of norepinephrine infusion pumps in critically ill adults: a prospective controlled study. Ann Intensive Care. 2015;5(1):40.', D+'10.1186/s13613-015-0083-7'),
+ 'CLSIM47': ('CLSI. Principles and Procedures for Blood Cultures. 2nd ed. CLSI guideline M47. Clinical and Laboratory Standards Institute.', 'https://www.clsi.org/standards/products/microbiology/documents/m47/'),
+ 'OMBELET22': ('Ombelet S, Natale A, Ronat JB, et al. Biphasic versus monophasic manual blood culture bottles for low-resource settings: an in-vitro study. Lancet Microbe. 2022;3(2):e124–e132.', 'https://doaj.org/article/abad32a4a7854f19aafd04d477433384'),
+ 'WEINSTEIN85': ('Weinstein MP, Reller LB, Mirrett S, Wang WL, Alcid DV. Controlled evaluation of Trypticase soy broth in agar slide and conventional blood culture systems. J Clin Microbiol. 1985;21(4):626–629.', D+'10.1128/jcm.21.4.626-629.1985'),
 }
