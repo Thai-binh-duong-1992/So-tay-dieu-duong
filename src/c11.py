@@ -70,16 +70,16 @@ page('B', 'dot-quy-cs', 'Đột quỵ: chăm sóc sau giờ đầu & phòng bi�
 <div class="box key"><span class="lab">3 việc điều dưỡng làm theo phác đồ (QASC: giảm tử vong/phụ thuộc)<sup class="rf">[[QASC]]</sup></span><ul>
 <li><b>Sốt</b>: đo nhiệt độ mỗi 4 giờ trong 72 giờ; ≥37,5°C: hạ sốt theo y lệnh, tìm nguyên nhân</li>
 <li><b>Đường huyết</b>: thử 4 lần/ngày trong 72 giờ; tăng: báo BS dùng insulin theo phác đồ</li>
-<li><b>Nuốt</b>: sàng lọc nuốt <b>trước khi cho ăn, uống, uống thuốc</b>; chưa qua sàng lọc: nhịn ăn uống, thuốc qua đường khác</li></ul></div>
+<li><b>Nuốt</b>: sàng lọc nuốt càng sớm càng tốt, <b>trong 24 giờ đầu và trước khi cho ăn, uống, uống thuốc</b><sup class="rf">[[REHAB26]]</sup>; chưa qua sàng lọc: nhịn ăn uống, thuốc qua đường khác</li></ul></div>
 <h3>Sàng lọc nuốt tại giường (ví dụ)</h3>
 <p class="small">BN tỉnh, ngồi thẳng ≥60°, kiểm soát được đầu, nuốt được nước bọt. Cho uống từng thìa nước rồi một ngụm nhỏ: <b>ho, sặc, giọng ướt, chảy nước ra miệng, SpO₂ giảm ≥2%</b> → dừng, nhịn ăn, báo BS và chuyên viên âm ngữ trị liệu. Đạt: cho ăn theo đúng chế độ, ngồi thẳng khi ăn và 30 phút sau ăn<sup class="rf">[[STROKE26]]</sup>.</p>
 <table class="t">
 <tr><th style="width:26%">Việc</th><th>Cách làm</th></tr>
-<tr><td>Tư thế, vai liệt</td><td>Kê gối đỡ toàn bộ tay liệt, vai hơi ra trước; <b>không kéo tay liệt</b> khi nâng, đỡ BN (trật khớp vai, đau vai); bàn tay không buông thõng<sup class="rf">[[REHAB16]]</sup></td></tr>
-<tr><td>Vận động</td><td>Theo y lệnh và nhóm phục hồi chức năng: <b>tránh tập nhiều, cường độ cao trong 24 giờ đầu</b> (AVERT); sau đó tập ngắn, nhiều lần, tăng dần<sup class="rf">[[AVERT]]</sup></td></tr>
+<tr><td>Tư thế, vai liệt</td><td>Kê gối đỡ toàn bộ tay liệt, vai hơi ra trước; <b>không kéo tay liệt</b> khi nâng, đỡ BN (trật khớp vai, đau vai); bàn tay không buông thõng<sup class="rf">[[REHAB16]]</sup>. <b>Không cho tập kéo ròng rọc qua đầu</b> khi vai yếu, đau hoặc bán trật<sup class="rf">[[REHAB26]]</sup></td></tr>
+<tr><td>Vận động</td><td>Theo y lệnh và nhóm phục hồi chức năng: <b>tránh tập nhiều, cường độ cao trong 24 giờ đầu</b> (AVERT); từ 24–48 giờ tập ngắn, nhiều lần, tăng dần<sup class="rf">[[AVERT]]</sup></td></tr>
 <tr><td>Huyết khối TM sâu</td><td>BN không tự đi được: <b>máy ép hơi ngắt quãng (IPC)</b> hai chân, mang liên tục cả ngày đêm, kiểm tra da mỗi ca<sup class="rf">[[CLOTS3]]</sup>; tất áp lực không dùng cho mục đích này</td></tr>
 <tr><td>Viêm phổi hít</td><td>Đầu cao 30° khi có nguy cơ hít sặc; vệ sinh răng miệng 2–3 lần/ngày; hút đờm khi cần ({{niv}})</td></tr>
-<tr><td>Tiểu tiện</td><td>Tránh đặt sonde tiểu lưu; nếu đặt: rút sớm; đo nước tiểu tồn lưu khi bí tiểu ({{sonde-tieu}})</td></tr>
+<tr><td>Tiểu tiện</td><td>Tránh đặt sonde tiểu lưu; nếu đã đặt: mỗi ngày hỏi BS để <b>rút trong 24 giờ</b> khi không còn lý do giữ<sup class="rf">[[REHAB26]]</sup>; đo nước tiểu tồn lưu khi bí tiểu ({{sonde-tieu}})</td></tr>
 <tr><td>Tri giác, HA</td><td>Glasgow/NIHSS theo lịch; điểm giảm ≥2 hoặc đau đầu, nôn, co giật: báo BS ngay ({{dot-quy-tsh}})</td></tr>
 <tr><td>Tâm lý, giao tiếp</td><td>Phát hiện trầm cảm, lo âu; BN thất ngôn: câu ngắn, câu hỏi có/không, bảng hình</td></tr></table>
 ''')
